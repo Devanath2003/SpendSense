@@ -1,0 +1,26 @@
+2026-12-01 17:14:03 | WARNING  | spendsense | Corrupted transaction -50.0 is invalid !
+2026-12-01 17:14:03 | INFO     | spendsense | Wallet snapshot saved to /home/c931/Curriculam/SpendSense/data/wallet_state.json
+2026-12-02 14:30:35 | INFO     | spendsense | Opened wallet session for owner: Devanath
+2026-12-02 14:30:35 | INFO     | spendsense | Executed 'add_transactions' in 0.01 ms
+2026-12-02 14:30:35 | INFO     | spendsense | Executed 'demo_record' in 0.12 ms
+2026-12-02 14:30:35 | INFO     | spendsense | Executed 'add_transactions' in 0.01 ms
+2026-12-02 14:30:35 | INFO     | spendsense | Executed 'demo_record' in 0.06 ms
+2026-12-02 14:30:35 | INFO     | spendsense | Wallet snapshot saved to /home/c931/Curriculam/SpendSense/data/wallet_state.json
+2026-12-02 14:30:35 | INFO     | spendsense | Wallet session closed cleanly, Snapshot saved
+2026-12-02 15:00:57 | INFO     | spendsense | Executed 'add_transactions' in 0.01 ms
+2026-12-02 15:00:57 | INFO     | spendsense | Executed 'add_transactions' in 0.01 ms
+2026-12-02 15:00:57 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:02:14 | INFO     | spendsense | Executed 'add_transactions' in 0.01 ms
+2026-12-03 10:02:14 | INFO     | spendsense | Executed 'add_transactions' in 0.01 ms
+2026-12-03 10:02:14 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:02:14 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:02:14 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:02:14 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:02:14 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:04:10 | INFO     | spendsense | Executed 'add_transactions' in 0.01 ms
+2026-12-03 10:04:10 | INFO     | spendsense | Executed 'add_transactions' in 0.01 ms
+2026-12-03 10:04:10 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:04:10 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:04:10 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:04:10 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
+2026-12-03 10:04:10 | INFO     | spendsense | Executed 'add_transactions' in 0.00 ms
