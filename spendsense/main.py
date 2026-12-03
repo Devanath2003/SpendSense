@@ -16,4 +16,4 @@ from spendsense import(
 
 logger = setup_logger()
 
-def load_initial_transactions(wallet: BudgetWallet)
+def load_initial_transactions(wallet: BudgetWallet  )
